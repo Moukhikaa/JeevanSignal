@@ -1,0 +1,9 @@
+services:
+  jeevansignal:
+    image: nginx:alpine
+    container_name: jeevansignal
+    ports:
+      - "3000:80"
+    volumes:
+      - ./:/usr/share/nginx/html:ro
+    restart: unless-stopped

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f7f6" />
+    <meta name="description" content="JeevanSignal is an offline-first emergency reporting prototype for communities in India." />
+    <title>JeevanSignal — emergency help, even offline</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#" data-nav="home" aria-label="JeevanSignal home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 4.8 33 10v9.2c0 8.1-5.5 13.4-13 16-7.5-2.6-13-7.9-13-16V10l13-5.2Z" fill="currentColor" opacity=".15"/><path d="M20 4.8 33 10v9.2c0 8.1-5.5 13.4-13 16-7.5-2.6-13-7.9-13-16V10l13-5.2Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M18 12h4v6h6v4h-6v6h-4v-6h-6v-4h6z" fill="currentColor"/></svg></span>
+          <span class="brand-copy"><strong>JeevanSignal</strong><small data-i18n="brandTag">Help, even offline</small></span>
+        </a>
+        <div class="nav-label" data-i18n="workspace">WORKSPACE</div>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <button class="nav-item active" type="button" data-nav="home"><span class="nav-icon">⌂</span><span data-i18n="navHome">Home</span></button>
+          <button class="nav-item" type="button" data-nav="report"><span class="nav-icon">◎</span><span data-i18n="navReport">Emergency report</span><span class="nav-dot"></span></button>
+          <button class="nav-item" type="button" data-nav="offline"><span class="nav-icon">⌁</span><span data-i18n="navOffline">Offline relay</span></button>
+          <button class="nav-item" type="button" data-nav="rescue"><span class="nav-icon">▧</span><span data-i18n="navRescue">Rescue dashboard</span><span class="nav-count" id="report-count">0</span></button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="offline-card"><span class="offline-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.8A13.4 13.4 0 0 1 21 8M6.5 12a8.3 8.3 0 0 1 11 0m-7.7 3.4a3.5 3.5 0 0 1 4.4 0M12 19h.01M3 3l18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><div><strong data-i18n="localFirst">Local first</strong><p data-i18n="localCopy">Reports stay on this device.</p></div><span class="status-dot"></span></div>
+          <div class="team-credit"><span>TEAM IYKYK</span><strong>Gorji Moukhika</strong><strong>Guruja Vignesh</strong></div>
+          <div class="sidebar-foot">JeevanSignal <span>·</span> Round 2 prototype</div>
+        </div>
+      </aside>
+      <div class="main-column">
+        <header class="topbar">
+          <div class="breadcrumb"><span data-i18n="prototypeLabel">COMMUNITY SAFETY</span><span class="crumb-slash">/</span><strong id="page-crumb" data-i18n="navHome">Home</strong></div>
+          <div class="topbar-actions"><div class="network-pill"><span class="pulse-dot"></span><span id="network-label" data-i18n="offlineReady">Offline-ready prototype</span></div>
+            <label class="language-picker"><span class="language-icon">文</span><span class="sr-only" data-i18n="chooseLanguage">Choose language</span><select id="language-select" aria-label="Choose language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="te">తెలుగు</option></select><span class="chevron">⌄</span></label>
+          </div>
+        </header>
+        <main id="main-content">
+          <section class="screen active" id="screen-home" aria-labelledby="home-title">
+            <div class="welcome-row"><div><p class="eyebrow" data-i18n="homeEyebrow">YOUR COMMUNITY, CONNECTED</p><h1 id="home-title"><span data-i18n="hello">Hello</span>, <span class="name-accent">Gorji</span><span class="wave">✳</span></h1><p class="lead" data-i18n="homeLead">When the network goes quiet, your voice still matters.</p></div><div class="today-chip"><span class="today-icon">◷</span><span id="today-date">Today</span></div></div>
+            <div class="home-grid">
+              <article class="sos-card"><div class="sos-topline"><span class="live-mark"><i></i><span data-i18n="emergencyAssist">EMERGENCY ASSIST</span></span><span class="sos-wave" aria-hidden="true">〰</span></div><div class="sos-copy"><h2 data-i18n="sosTitle">Need help right now?</h2><p data-i18n="sosDescription">Tap and tell us what happened. Your report is saved on this phone, even without internet.</p></div>
+                <button class="sos-button" id="sos-button" type="button"><span class="sos-button-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10m0 0a4 4 0 0 0 4-4M12 13a4 4 0 0 1-4-4m-3 0a7 7 0 0 0 14 0m-7 8v5m-4 0h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><span><strong data-i18n="tapSpeak">Tap and Speak</strong><small data-i18n="sosSub">Voice or text · private to this device</small></span><span class="button-arrow">↗</span></button>
+                <div class="sos-note"><span class="shield">✓</span><span data-i18n="sosNote">Only share what you know. You can check every detail before saving.</span></div>
+              </article>
+              <article class="quick-card"><div class="quick-heading"><div><p class="eyebrow" data-i18n="quickHelp">QUICK HELP</p><h2 data-i18n="saySomething">Say something like</h2></div><span class="sparkle">✳</span></div><blockquote id="example-quote">“Flood water has entered our village. Four people are trapped in our house.”</blockquote><div class="quick-divider"></div><div class="quick-points"><div><span class="point-icon coral">01</span><span data-i18n="quickPoint1">Tell us what is happening</span></div><div><span class="point-icon teal">02</span><span data-i18n="quickPoint2">Check your report together</span></div><div><span class="point-icon blue">03</span><span data-i18n="quickPoint3">Save it, even offline</span></div></div></article>
+            </div>
+            <div class="section-heading"><div><p class="eyebrow" data-i18n="activityEyebrow">ON THIS DEVICE</p><h2 data-i18n="recentReports">Recent reports</h2></div><button type="button" class="text-button" data-nav="rescue"><span data-i18n="viewAll">View all</span><span>→</span></button></div>
+            <div class="recent-strip" id="recent-reports"></div>
+            <div class="prototype-note"><span class="note-icon">i</span><span data-i18n="homePrototypeNote">This is a prototype. Voice recognition depends on your browser and may need internet. Text reporting always works, and reports stay saved locally.</span></div>
+          </section>
+
+          <section class="screen" id="screen-report" aria-labelledby="report-title" hidden>
+            <div class="page-intro"><div><p class="eyebrow" data-i18n="reportEyebrow">STEP 1 · TELL US WHAT HAPPENED</p><h1 id="report-title" data-i18n="reportTitle">Emergency report</h1><p class="lead" data-i18n="reportLead">Speak or type. You’ll review every detail before it’s saved.</p></div><span class="step-chip"><span>1</span><span data-i18n="stepOf">of 3</span></span></div>
+            <div class="report-layout"><div class="report-main">
+              <article class="panel voice-panel"><div class="panel-heading"><div class="mic-ring" id="mic-indicator"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-5a3.5 3.5 0 0 0-7 0v5A3.5 3.5 0 0 0 12 15Zm6-3.5a6 6 0 0 1-12 0M12 17.5V21m-4 0h8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div><div><p class="eyebrow" data-i18n="voiceInput">VOICE INPUT</p><h2 id="voice-heading" data-i18n="readyToListen">Ready when you are</h2></div><span class="voice-status" id="voice-status" data-i18n="notRecording">Not recording</span></div><p class="voice-prompt" id="voice-prompt" data-i18n="voicePrompt">“JeevanSignal is ready. Tell us what happened.”</p><div class="transcript-wrap"><label for="transcript" data-i18n="heardLabel">WHAT WE HEARD · EDITABLE</label><textarea id="transcript" rows="3" data-i18n-placeholder="transcriptPlaceholder" placeholder="Your words will appear here. You can type instead if speech recognition is unavailable."></textarea><div class="transcript-foot"><span id="transcript-hint" data-i18n="speechHint">Speech recognition availability depends on your browser.</span><button type="button" class="record-button" id="record-button"><span class="record-icon">●</span><span data-i18n="startRecording">Start recording</span></button></div></div></article>
+              <article class="panel details-panel"><div class="panel-title-row"><div><p class="eyebrow" data-i18n="reviewEyebrow">PLEASE CHECK</p><h2 data-i18n="detailsTitle">Emergency details</h2></div><span class="editable-badge"><span>✎</span><span data-i18n="editable">Editable</span></span></div>
+                <div class="followup-box" id="followup-box"><span class="followup-mark">?</span><div><strong data-i18n="followupTitle">A couple of details need your attention</strong><p id="followup-text" data-i18n="followupMissing">How many people need help? Is anyone injured? Where are you?</p></div></div>
+                <div class="form-grid">
+                  <label class="field field-wide"><span data-i18n="emergencyType">Emergency type</span><select id="field-type"><option value="Flood">Flood</option><option value="Cyclone / storm">Cyclone / storm</option><option value="Landslide">Landslide</option><option value="Fire">Fire</option><option value="Medical emergency">Medical emergency</option><option value="Other">Other</option></select></label>
+                  <label class="field"><span data-i18n="peopleAffected">People needing help</span><div class="input-with-unit"><input id="field-people" type="number" min="1" max="999" inputmode="numeric" placeholder="e.g. 4" /><span data-i18n="peopleUnit">people</span></div></label>
+                  <label class="field"><span data-i18n="injuryDetails">Injuries / medical needs</span><input id="field-injuries" type="text" data-i18n-placeholder="injuryPlaceholder" placeholder="e.g. one injured · none known" /></label>
+                  <label class="field field-wide"><span data-i18n="locationLabel">Location · GPS or a place name</span><div class="location-input"><span class="pin-icon">⌖</span><input id="field-location" type="text" data-i18n-placeholder="locationPlaceholder" placeholder="Village, landmark, or address" /><button type="button" class="gps-button" id="gps-button"><span>◎</span><span data-i18n="useGps">Use GPS</span></button></div><small class="field-hint" id="gps-hint" data-i18n="gpsHint">If GPS isn’t available, enter your village or a nearby landmark.</small></label>
+                </div>
+                <div class="report-actions"><button type="button" class="secondary-button" id="edit-report-button"><span>✎</span><span data-i18n="editDetails">Edit details</span></button><button type="button" class="primary-button" id="confirm-report-button"><span data-i18n="confirmSave">Confirm &amp; save offline</span><span>→</span></button></div>
+                <div class="confirm-hint"><span>◖</span><span data-i18n="confirmHint">We’ll read the summary aloud first. Nothing is saved until you confirm.</span></div>
+              </article>
+            </div><aside class="report-aside"><article class="safety-card"><span class="safety-icon">♡</span><p class="eyebrow" data-i18n="youAreInControl">YOU’RE IN CONTROL</p><h3 data-i18n="checkBeforeSave">Check before you save</h3><p data-i18n="checkCopy">We never guess how many people need help. Correct anything that sounds wrong. Your report stays on this phone.</p><div class="safety-check"><span>✓</span><span data-i18n="noAutoSend">No automatic sending</span></div></article><article class="help-card"><span class="help-card-icon">↗</span><div><strong data-i18n="needImmediateHelp">Need immediate help?</strong><p data-i18n="officialHelp">Call India’s emergency number 112 if you have network service.</p></div></article><div class="private-note"><span>⌑</span><span data-i18n="privateNote">Reports are stored in this browser only. They are not sent to emergency services.</span></div></aside></div>
+          </section>
+
+          <section class="screen" id="screen-offline" aria-labelledby="offline-title" hidden>
+            <div class="page-intro"><div><p class="eyebrow" data-i18n="relayEyebrow">STEP 2 · KEEP THE MESSAGE MOVING</p><h1 id="offline-title" data-i18n="offlineTitle">Offline relay</h1><p class="lead" data-i18n="offlineLead">See how saved reports could move from phone to phone.</p></div><span class="sim-chip"><span class="sim-dot"></span><span data-i18n="simulated">SIMULATED</span></span></div>
+            <div class="relay-banner"><div class="relay-banner-icon">⌁</div><div><strong data-i18n="simulationOnly">Bluetooth / Wi-Fi Direct relay is simulated</strong><p data-i18n="simulationCopy">This web prototype doesn’t use nearby-device radios. Every simulated action is labelled and never means a rescue centre received the message.</p></div><span class="relay-banner-tag" data-i18n="honestStatus">Honest status</span></div>
+            <div class="status-key" aria-label="Communication status guide">
+              <div><span class="status-badge" data-i18n="statusSaved">Saved Offline</span><small data-i18n="statusSavedNote">Stored on this phone</small></div>
+              <div><span class="status-badge waiting" data-i18n="statusWaiting">Waiting for Nearby Device</span><small data-i18n="statusWaitingNote">Needs a real compatible phone</small></div>
+              <div><span class="status-badge relayed" data-i18n="statusRelayed">Relayed · simulation</span><small data-i18n="statusRelayedNote">Demo action only</small></div>
+              <div><span class="status-badge delivery-locked" data-i18n="statusDelivered">Delivered to Rescue Centre</span><small data-i18n="statusDeliveredNote">Unavailable here · needs gateway confirmation</small></div>
+            </div>
+            <div class="relay-grid"><article class="panel discovery-panel"><div class="panel-title-row"><div><p class="eyebrow" data-i18n="nearbyDevices">NEARBY DEVICES</p><h2 data-i18n="findNeighbors">Find a nearby phone</h2></div><span class="radar-icon">⌁</span></div><p class="panel-copy" data-i18n="discoveryCopy">In the full app, compatible phones could pass saved alerts along without internet.</p><div class="device-empty" id="device-empty"><div class="radar-illustration"><span class="radar-ring ring-one"></span><span class="radar-ring ring-two"></span><span class="radar-center">⌁</span></div><strong data-i18n="notScanning">Not scanning yet</strong><span data-i18n="scanPrompt">Start a demo scan to see the relay flow.</span></div><div class="device-list" id="device-list" hidden></div><button type="button" class="primary-button full-button" id="scan-button"><span>⌁</span><span data-i18n="startScan">Start demo scan</span><span>→</span></button></article>
+              <article class="panel relay-panel"><div class="panel-title-row"><div><p class="eyebrow" data-i18n="relayQueue">RELAY QUEUE</p><h2 data-i18n="savedMessages">Saved messages</h2></div><span class="queue-count" id="queue-count">0</span></div><p class="panel-copy" data-i18n="queueCopy">Reports stay saved here even after a simulated relay.</p><div class="queue-list" id="queue-list"></div></article></div>
+            <article class="panel relay-history-panel"><div class="panel-title-row"><div><p class="eyebrow" data-i18n="activityLog">ACTIVITY LOG</p><h2 data-i18n="relayHistory">Relay history</h2></div><span class="history-live"><i></i><span data-i18n="localLog">LOCAL LOG</span></span></div><div id="relay-history" class="history-list"></div></article>
+            <div class="prototype-note"><span class="note-icon">i</span><span data-i18n="relayNote">A real release would need Android or iOS Bluetooth / Wi-Fi Direct support and a trusted responder gateway. Those connections aren’t part of this prototype.</span></div>
+          </section>
+
+          <section class="screen" id="screen-rescue" aria-labelledby="rescue-title" hidden>
+            <div class="page-intro dashboard-intro"><div><p class="eyebrow" data-i18n="rescueEyebrow">STEP 3 · SEE WHO NEEDS HELP</p><h1 id="rescue-title" data-i18n="rescueTitle">Rescue dashboard</h1><p class="lead" data-i18n="rescueLead">A local view of reports saved on this device.</p></div><span class="demo-chip"><span class="demo-lock">▣</span><span data-i18n="demoDashboard">DEMO · DEVICE ONLY</span></span></div>
+            <div class="dashboard-metrics"><article class="metric-card"><span class="metric-icon coral-bg">!</span><div><span data-i18n="totalReports">Total reports</span><strong id="metric-total">0</strong></div><small data-i18n="savedOnDevice">saved on device</small></article><article class="metric-card"><span class="metric-icon amber-bg">◷</span><div><span data-i18n="needsRelay">Needs relay</span><strong id="metric-queue">0</strong></div><small data-i18n="awaitingPhone">waiting for nearby phone</small></article><article class="metric-card"><span class="metric-icon teal-bg">✓</span><div><span data-i18n="acknowledged">Acknowledged</span><strong id="metric-ack">0</strong></div><small data-i18n="localDemoOnly">local demo only</small></article></div>
+            <div class="dashboard-content"><article class="panel map-panel"><div class="panel-title-row"><div><p class="eyebrow" data-i18n="reportLocations">REPORT LOCATIONS</p><h2 data-i18n="schematicMap">Location plot</h2></div><span class="map-legend"><i></i><span data-i18n="gpsPin">GPS pin</span></span></div><div class="schematic-map" id="schematic-map"><div class="map-grid"></div><span class="map-label map-n">N</span><span class="map-label map-east">E</span><span class="map-caption" data-i18n="mapSchematic">Schematic · India region</span><div class="map-empty" id="map-empty"><span>⌖</span><p data-i18n="mapEmpty">GPS pins will appear here when a report has coordinates.</p></div><div id="map-pins"></div></div><div class="map-foot"><span class="map-foot-mark">i</span><span data-i18n="mapFoot">Place names are shown on report cards. This sketch is not a navigation map.</span></div></article>
+              <div class="priority-panel"><div class="panel-title-row"><div><p class="eyebrow" data-i18n="priorityQueue">PRIORITY QUEUE</p><h2 data-i18n="allReports">All reports</h2></div><span class="queue-count" id="dashboard-count">0</span></div><div class="filter-row"><button type="button" class="filter-chip active" data-filter="all" data-i18n="filterAll">All</button><button type="button" class="filter-chip" data-filter="needs-relay" data-i18n="filterNeedsRelay">Needs relay</button><button type="button" class="filter-chip" data-filter="acknowledged" data-i18n="filterAcknowledged">Acknowledged</button></div><div id="dashboard-reports" class="dashboard-reports"></div></div></div>
+            <div class="responder-note"><span class="responder-icon">i</span><div><strong data-i18n="responderNoteTitle">Responder view is a local demo</strong><p data-i18n="responderNoteCopy">No authorized responders are connected. Acknowledge buttons only change this browser’s demo data.</p></div><span class="responder-badge" data-i18n="notConnected">NOT CONNECTED</span></div>
+          </section>
+        </main>
+        <footer class="app-footer"><span>JeevanSignal <span class="footer-sep">·</span> <span data-i18n="footerPrototype">Round 2 prototype</span></span><span class="footer-team">Team IYKYK · Gorji Moukhika · Guruja Vignesh</span><span data-i18n="footerDisclaimer">Supports emergency response. Does not replace official services.</span></footer>
+      </div>
+    </div>
+  </body>
+</html>
