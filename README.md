@@ -1,6 +1,12 @@
 # JeevanSignal
 
-JeevanSignal is a mobile-first prototype for recording emergency reports when a phone has no internet connection. It supports English, Hindi and Telugu, keeps reports in the browser local storage, and labels nearby-device relay and responder acknowledgements as simulations.
+JeevanSignal is a mobile-first emergency reporting prototype for communities affected by floods, cyclones, landslides, and other disasters. The interface supports English, Hindi and Telugu, keeps reports in browser storage, and labels nearby-device relay and responder acknowledgements as simulations.
+
+The home screen features an interactive 3D signal globe made with CSS 3D transforms. It works without downloading a graphics library or needing a network connection. People can start a real report or open a clearly marked fictional sample journey to explore report review and local saving.
+
+## Native Android development
+
+The first real-device development track is in [`android-app/`](android-app/README.md). It currently builds an Android app that creates reviewed reports and encrypts them into local storage. Real nearby-phone relay and responder delivery are still being developed; the Android app labels those capabilities honestly.
 
 ## Start the app
 
@@ -15,12 +21,12 @@ The app has no API keys, environment file, backend, or runtime service dependenc
 ## Try the reporting journey
 
 1. Choose English, Hindi, or Telugu on the home screen.
-2. Tap Tap and Speak. If your browser offers speech recognition, allow microphone access and start recording. Otherwise, type in the transcript box.
-3. Check the emergency type and fill in the number of people, injuries (or “none known”), and a village, landmark, address, or GPS location. Correct any mistaken detail.
-4. Tap Confirm and save offline, review the spoken and on-screen confirmation, then confirm to save on this device.
-5. Open Offline relay, start the demo scan, and select Relay (simulate). The report remains stored locally. This does not connect to another phone or rescue centre.
-6. Open Rescue dashboard to view the report, filter the local queue, and try the local demo acknowledgement.
-
+2. Choose **Explore a sample alert** for a fictional pre-filled report, or tap **Tap and Speak** to start a new report.
+3. If your browser offers speech recognition, allow microphone access and start recording. Otherwise, type in the transcript box.
+4. Check the emergency type and fill in the number of people, injuries (or “none known”), and a village, landmark, address, or GPS location. Correct any mistaken detail.
+5. Review the spoken and on-screen summary and confirm to save the report on this device.
+6. Open Offline relay, start the demo scan, and select Relay (simulate). The report remains stored locally. This does not connect to another phone or rescue centre.
+7. Open Rescue dashboard to view the report, filter the local queue, and try the local demo acknowledgement.
 ## Prototype boundaries
 
 - Reports and relay history use this browser local storage; they are not synced or transmitted. After the app has been opened once, a service worker caches the app shell so it can reopen without internet.

@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">JeevanSignal</string>
+    <string name="tagline">Help, even offline</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_new_report">New report</string>
+    <string name="nav_reports">My reports</string>
+    <string name="nav_nearby">Nearby</string>
+    <string name="home_eyebrow">COMMUNITY SAFETY</string>
+    <string name="home_title">When networks fail, your details still matter.</string>
+    <string name="home_body">Create an emergency report and save it securely on this phone. You can review every detail before saving.</string>
+    <string name="home_cta">Create an emergency report</string>
+    <string name="home_local_title">Stored on this phone</string>
+    <string name="home_local_body">Reports are encrypted on this device. They are not sent to responders in this first release.</string>
+    <string name="home_emergency_title">Need immediate help?</string>
+    <string name="home_emergency_body">Call India’s emergency number 112 when phone service is available.</string>
+    <string name="report_title">Emergency report</string>
+    <string name="report_intro">Speak is coming next. For now, enter what you know and check it before saving.</string>
+    <string name="field_type">Emergency type</string>
+    <string name="field_description">What happened?</string>
+    <string name="hint_description">Describe the emergency in your own words</string>
+    <string name="field_people">People needing help</string>
+    <string name="hint_people">For example, 4</string>
+    <string name="field_injuries">Injuries or medical needs</string>
+    <string name="hint_injuries">Enter details, or leave blank if unknown</string>
+    <string name="field_location">Village, landmark, or address</string>
+    <string name="hint_location">Enter a place name you know</string>
+    <string name="review_button">Review report</string>
+    <string name="cancel">Go back</string>
+    <string name="confirm_save">Confirm and save on this phone</string>
+    <string name="review_title">Check before saving</string>
+    <string name="review_local_note">If you confirm, the report will be encrypted and stored only on this phone. It will not be sent to anyone.</string>
+    <string name="review_unknown">Not provided</string>
+    <string name="saved_title">Report saved</string>
+    <string name="saved_message">Saved securely on this phone. It has not been sent to anyone.</string>
+    <string name="reports_title">Reports on this phone</string>
+    <string name="reports_empty_title">No reports saved yet</string>
+    <string name="reports_empty_body">Reports you confirm will appear here and remain on this device.</string>
+    <string name="status_saved_offline">Saved Offline</string>
+    <string name="local_only_note">Local storage only · no responder is connected</string>
+    <string name="nearby_title">Nearby relay</string>
+    <string name="nearby_not_ready_title">Radio relay is not enabled yet</string>
+    <string name="nearby_not_ready_body">Your saved reports remain safely on this phone. We are building and testing direct phone-to-phone transfer before showing any relay status.</string>
+    <string name="nearby_next_step">Next step: connect two JeevanSignal phones nearby and verify each report’s ID before forwarding it.</string>
+    <string name="description_required">Describe what happened before reviewing.</string>
+    <string name="people_required">Enter a number of people greater than zero.</string>
+    <string name="save_error">Could not safely save this report. Your entries are still on screen. Please try again.</string>
+    <string name="read_error">Saved reports could not be opened securely. The app has kept the stored data unchanged.</string>
+    <string-array name="languages">
+        <item>English</item>
+        <item>हिन्दी</item>
+        <item>తెలుగు</item>
+    </string-array>
+    <string-array name="type_keys">
+        <item>flood</item>
+        <item>storm</item>
+        <item>landslide</item>
+        <item>fire</item>
+        <item>medical</item>
+        <item>other</item>
+    </string-array>
+    <string-array name="type_labels">
+        <item>Flood</item>
+        <item>Cyclone or storm</item>
+        <item>Landslide</item>
+        <item>Fire</item>
+        <item>Medical emergency</item>
+        <item>Other</item>
+    </string-array>
+</resources>

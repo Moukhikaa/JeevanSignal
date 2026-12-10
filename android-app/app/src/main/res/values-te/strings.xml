@@ -1,0 +1,55 @@
+<resources>
+    <string name="tagline">నెట్‌వర్క్ లేకున్నా సహాయం</string>
+    <string name="nav_home">హోమ్</string>
+    <string name="nav_new_report">కొత్త నివేదిక</string>
+    <string name="nav_reports">నా నివేదికలు</string>
+    <string name="nav_nearby">దగ్గరలో</string>
+    <string name="home_eyebrow">సమాజ భద్రత</string>
+    <string name="home_title">నెట్‌వర్క్ పోయినా, మీ సమాచారం ముఖ్యం.</string>
+    <string name="home_body">అత్యవసర నివేదికను తయారు చేసి ఈ ఫోన్‌లో సురక్షితంగా భద్రపరచండి. సేవ్ చేసే ముందు ప్రతి వివరాన్ని చూసుకోండి.</string>
+    <string name="home_cta">అత్యవసర నివేదిక తయారు చేయండి</string>
+    <string name="home_local_title">ఈ ఫోన్‌లో భద్రం</string>
+    <string name="home_local_body">నివేదికలు ఈ పరికరంలో ఎన్‌క్రిప్ట్ అవుతాయి. ఈ మొదటి వెర్షన్‌లో అవి సహాయకులకు పంపబడవు.</string>
+    <string name="home_emergency_title">వెంటనే సహాయం కావాలా?</string>
+    <string name="home_emergency_body">ఫోన్ సేవ అందుబాటులో ఉంటే భారత అత్యవసర నంబర్ 112కు కాల్ చేయండి.</string>
+    <string name="report_title">అత్యవసర నివేదిక</string>
+    <string name="report_intro">వాయిస్ ఇన్‌పుట్ తదుపరి దశ. ఇప్పటికి తెలిసిన వివరాలు రాసి, సేవ్ చేసే ముందు చూసుకోండి.</string>
+    <string name="field_type">అత్యవసర రకం</string>
+    <string name="field_description">ఏమైంది?</string>
+    <string name="hint_description">మీ మాటల్లో అత్యవసర పరిస్థితిని వివరించండి</string>
+    <string name="field_people">సహాయం అవసరమైన వ్యక్తులు</string>
+    <string name="hint_people">ఉదాహరణకు, 4</string>
+    <string name="field_injuries">గాయాలు లేదా వైద్య అవసరాలు</string>
+    <string name="hint_injuries">వివరాలు రాయండి లేదా తెలియకపోతే ఖాళీగా వదలండి</string>
+    <string name="field_location">గ్రామం, గుర్తింపు స్థలం లేదా చిరునామా</string>
+    <string name="hint_location">మీకు తెలిసిన ప్రదేశం పేరు రాయండి</string>
+    <string name="review_button">నివేదికను చూడండి</string>
+    <string name="cancel">వెనక్కి</string>
+    <string name="confirm_save">నిర్ధారించి ఈ ఫోన్‌లో సేవ్ చేయండి</string>
+    <string name="review_title">సేవ్ చేసే ముందు తనిఖీ చేయండి</string>
+    <string name="review_local_note">మీరు నిర్ధారిస్తే, నివేదిక ఎన్‌క్రిప్ట్ అయి ఈ ఫోన్‌లో మాత్రమే సేవ్ అవుతుంది. ఎవరికీ పంపబడదు.</string>
+    <string name="review_unknown">వివరాలు ఇవ్వలేదు</string>
+    <string name="saved_title">నివేదిక సేవ్ అయింది</string>
+    <string name="saved_message">ఈ ఫోన్‌లో సురక్షితంగా సేవ్ అయింది. ఎవరికీ పంపబడలేదు.</string>
+    <string name="reports_title">ఈ ఫోన్‌లోని నివేదికలు</string>
+    <string name="reports_empty_title">ఇంకా నివేదికలు సేవ్ చేయలేదు</string>
+    <string name="reports_empty_body">మీరు నిర్ధారించిన నివేదికలు ఇక్కడ కనిపిస్తాయి; ఈ పరికరంలోనే ఉంటాయి.</string>
+    <string name="status_saved_offline">ఆఫ్‌లైన్‌లో సేవ్ అయింది</string>
+    <string name="local_only_note">స్థానిక నిల్వ మాత్రమే · సహాయక కేంద్రం కనెక్ట్ కాలేదు</string>
+    <string name="nearby_title">దగ్గరలో పంపకం</string>
+    <string name="nearby_not_ready_title">రేడియో పంపకం ఇంకా ప్రారంభం కాలేదు</string>
+    <string name="nearby_not_ready_body">మీ నివేదికలు ఈ ఫోన్‌లో సురక్షితంగా ఉంటాయి. పంపిన స్థితిని చూపించే ముందు, రెండు ఫోన్ల మధ్య నేరుగా పంపకాన్ని తయారు చేసి పరీక్షిస్తున్నాం.</string>
+    <string name="nearby_next_step">తదుపరి దశ: రెండు JeevanSignal ఫోన్లను కలిపి, ముందుకు పంపే ముందు ప్రతి నివేదిక IDని నిర్ధారించడం.</string>
+    <string name="description_required">తనిఖీ చేసే ముందు ఏమైందో వివరించండి.</string>
+    <string name="people_required">సున్నా కంటే ఎక్కువ మంది సంఖ్యను నమోదు చేయండి.</string>
+    <string name="save_error">ఈ నివేదికను సురక్షితంగా సేవ్ చేయలేకపోయాం. మీరు నమోదు చేసినవి స్క్రీన్‌పై ఉన్నాయి. మళ్లీ ప్రయత్నించండి.</string>
+    <string name="read_error">సేవ్ చేసిన నివేదికలను సురక్షితంగా తెరవలేకపోయాం. నిల్వ చేసిన డేటాను యాప్ మార్చలేదు.</string>
+    <string-array name="type_labels">
+        <item>వరద</item>
+        <item>తుఫాను</item>
+        <item>కొండచరియలు విరిగిపడటం</item>
+        <item>అగ్ని</item>
+        <item>వైద్య అత్యవసరం</item>
+        <item>ఇతర</item>
+    </string-array>
+</resources>

@@ -1,0 +1,55 @@
+<resources>
+    <string name="tagline">बिना नेटवर्क भी मदद</string>
+    <string name="nav_home">होम</string>
+    <string name="nav_new_report">नई रिपोर्ट</string>
+    <string name="nav_reports">मेरी रिपोर्ट</string>
+    <string name="nav_nearby">आस-पास</string>
+    <string name="home_eyebrow">समुदाय की सुरक्षा</string>
+    <string name="home_title">नेटवर्क बंद हो जाए, तब भी आपकी जानकारी ज़रूरी है।</string>
+    <string name="home_body">आपातकालीन रिपोर्ट बनाएं और इस फोन पर सुरक्षित रखें। सेव करने से पहले हर जानकारी जांचें।</string>
+    <string name="home_cta">आपातकालीन रिपोर्ट बनाएं</string>
+    <string name="home_local_title">इस फोन में सुरक्षित</string>
+    <string name="home_local_body">रिपोर्ट इस डिवाइस पर एन्क्रिप्ट होती हैं। इस पहले संस्करण में वे बचाव दल को नहीं भेजी जातीं।</string>
+    <string name="home_emergency_title">तुरंत मदद चाहिए?</string>
+    <string name="home_emergency_body">फोन सेवा उपलब्ध हो तो भारत के आपातकालीन नंबर 112 पर कॉल करें।</string>
+    <string name="report_title">आपातकालीन रिपोर्ट</string>
+    <string name="report_intro">आवाज़ से रिपोर्ट अगली सुविधा है। अभी जो जानकारी है, उसे लिखें और सेव करने से पहले जांचें।</string>
+    <string name="field_type">आपातकाल का प्रकार</string>
+    <string name="field_description">क्या हुआ?</string>
+    <string name="hint_description">अपने शब्दों में आपातकाल बताएं</string>
+    <string name="field_people">मदद की ज़रूरत वाले लोग</string>
+    <string name="hint_people">उदाहरण: 4</string>
+    <string name="field_injuries">चोट या चिकित्सा ज़रूरत</string>
+    <string name="hint_injuries">जानकारी लिखें, या पता न हो तो खाली छोड़ें</string>
+    <string name="field_location">गांव, पहचान की जगह या पता</string>
+    <string name="hint_location">जगह का जो नाम पता हो, लिखें</string>
+    <string name="review_button">रिपोर्ट जांचें</string>
+    <string name="cancel">वापस जाएं</string>
+    <string name="confirm_save">पुष्टि करके इस फोन में सेव करें</string>
+    <string name="review_title">सेव करने से पहले जांचें</string>
+    <string name="review_local_note">पुष्टि करने पर रिपोर्ट एन्क्रिप्ट होकर सिर्फ इस फोन में सेव होगी। यह किसी को नहीं भेजी जाएगी।</string>
+    <string name="review_unknown">जानकारी नहीं दी</string>
+    <string name="saved_title">रिपोर्ट सेव हुई</string>
+    <string name="saved_message">इस फोन पर सुरक्षित सेव हुई। किसी को भेजी नहीं गई है।</string>
+    <string name="reports_title">इस फोन की रिपोर्ट</string>
+    <string name="reports_empty_title">अभी कोई रिपोर्ट सेव नहीं है</string>
+    <string name="reports_empty_body">पुष्टि की गई रिपोर्ट यहां दिखेंगी और इसी डिवाइस पर रहेंगी।</string>
+    <string name="status_saved_offline">ऑफलाइन सेव</string>
+    <string name="local_only_note">सिर्फ स्थानीय भंडारण · कोई बचावकर्मी जुड़ा नहीं है</string>
+    <string name="nearby_title">आस-पास भेजना</string>
+    <string name="nearby_not_ready_title">रेडियो से भेजना अभी चालू नहीं है</string>
+    <string name="nearby_not_ready_body">आपकी रिपोर्ट इस फोन पर सुरक्षित रहती है। भेजने की स्थिति दिखाने से पहले हम दो फोन के बीच सीधा ट्रांसफर बनाकर जांच रहे हैं।</string>
+    <string name="nearby_next_step">अगला कदम: दो JeevanSignal फोन जोड़कर, आगे भेजने से पहले हर रिपोर्ट की पहचान जांचना।</string>
+    <string name="description_required">जांचने से पहले बताएं कि क्या हुआ।</string>
+    <string name="people_required">शून्य से बड़ी लोगों की संख्या लिखें।</string>
+    <string name="save_error">रिपोर्ट सुरक्षित रूप से सेव नहीं हुई। जानकारी अभी स्क्रीन पर है। फिर कोशिश करें।</string>
+    <string name="read_error">सेव की गई रिपोर्ट सुरक्षित तरीके से नहीं खुली। ऐप ने संग्रहीत डेटा नहीं बदला है।</string>
+    <string-array name="type_labels">
+        <item>बाढ़</item>
+        <item>चक्रवात या तूफान</item>
+        <item>भूस्खलन</item>
+        <item>आग</item>
+        <item>चिकित्सा आपातकाल</item>
+        <item>अन्य</item>
+    </string-array>
+</resources>
