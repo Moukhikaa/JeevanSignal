@@ -1,42 +1,63 @@
 # JeevanSignal
 
-JeevanSignal is a mobile-first emergency reporting prototype for communities affected by floods, cyclones, landslides, and other disasters. The interface supports English, Hindi and Telugu, keeps reports in browser storage, and labels nearby-device relay and responder acknowledgements as simulations.
+**Emergency reporting for communities when ordinary networks are unreliable.**
 
-The interface uses an interactive CSS 3D signal globe, a pointer-responsive 3D atmosphere behind every screen, and tactile depth on cards and controls. These effects work without downloading a graphics library or needing a network connection. People can start a real report or open a clearly marked fictional sample journey to explore report review and local saving.
+[Open the live prototype](https://jeevansignal.vercel.app/) · Team IYKYK
 
-## Native Android development
+JeevanSignal is a mobile-first emergency reporting prototype for people affected by floods, cyclones, landslides, and other disasters. It helps a person describe an emergency, review the details, and save a report locally. The interface supports English, Hindi, and Telugu.
 
-The first real-device development track is in [`android-app/`](android-app/README.md). It currently builds an Android app that creates reviewed reports and encrypts them into local storage. Real nearby-phone relay and responder delivery are still being developed; the Android app labels those capabilities honestly.
+## What you can explore
 
-## Start the app
+- **Report an emergency:** speak when browser speech recognition is available, or type a description. Review and edit the recognized text and details before saving.
+- **Add the key details:** emergency type, people needing help, injuries or medical needs, and GPS coordinates or a place name.
+- **Save locally:** reports stay in the current browser on the current device. The app shell is cached so it can reopen after its first load.
+- **See the responder view:** the dashboard shows reports stored in that browser, including their status and a schematic map.
+- **Try the relay demo:** nearby-device discovery and message forwarding are clearly labeled simulations.
+- **Explore the 3D interface:** a CSS 3D signal globe, a pointer-responsive atmospheric background, orbital shapes, and depth effects on cards and controls. No external graphics library or API key is required.
 
-From this folder, run the command:
+Choose **Explore a sample alert** to open fictional example data without recording a real emergency. You can edit it, but it is only saved if you confirm.
 
-    docker compose up
+## Run it locally
 
-Then open http://localhost:3000. Docker Compose serves the app on port 3000. Stop it with Ctrl+C.
+You need Docker Compose. From the project root, run:
 
-The app has no API keys, environment file, backend, or runtime service dependency. The Docker host needs the Nginx image available locally or internet access to download it once.
+```sh
+docker compose up
+```
 
-## Try the reporting journey
+Open [http://localhost:3000](http://localhost:3000). Stop the container with `Ctrl+C` (or run `docker compose down` in another terminal). The Compose file serves the static app with Nginx on port 3000. No `.env` file, account, or secret key is needed. Docker may need to download the Nginx image the first time.
 
-1. Choose English, Hindi, or Telugu on the home screen.
-2. Choose **Explore a sample alert** for a fictional pre-filled report, or tap **Tap and Speak** to start a new report.
-3. If your browser offers speech recognition, allow microphone access and start recording. Otherwise, type in the transcript box.
-4. Check the emergency type and fill in the number of people, injuries (or “none known”), and a village, landmark, address, or GPS location. Correct any mistaken detail.
-5. Review the spoken and on-screen summary and confirm to save the report on this device.
-6. Open Offline relay, start the demo scan, and select Relay (simulate). The report remains stored locally. This does not connect to another phone or rescue centre.
-7. Open Rescue dashboard to view the report, filter the local queue, and try the local demo acknowledgement.
-## Prototype boundaries
+## Try the reporting flow
 
-- Reports and relay history use this browser local storage; they are not synced or transmitted. After the app has been opened once, a service worker caches the app shell so it can reopen without internet.
-- Voice recognition and text-to-speech depend on browser and device support. Browser speech recognition may need internet and may not work offline. Manual text entry and local saving do not use speech recognition.
-- GPS requires browser permission and a supported secure context. A village, landmark, or address can be entered when GPS is unavailable.
-- Bluetooth, Wi-Fi Direct, SMS delivery, a rescue gateway, and authorized responder access are not implemented. Demo actions never mark a report as delivered to a rescue centre.
-- The dashboard map is schematic. It places a pin only when a report has GPS coordinates and is not a navigation map.
-- JeevanSignal supports emergency response; it does not replace official services. In India, call 112 when phone service is available.
+1. Select English, Hindi, or Telugu.
+2. Choose **Explore a sample alert** or tap **Tap and Speak** to start a report.
+3. If speech recognition is available in your browser, allow microphone access; otherwise, type the report.
+4. Review and correct the emergency type, number of people, injury information, and location.
+5. Confirm the spoken summary to save the report on this device.
+6. Open **Offline relay** to inspect the simulated discovery and forwarding flow.
+7. Open **Rescue dashboard** to review reports saved in this browser.
+
+## Data, privacy, and prototype limits
+
+- Web reports and relay history are stored in browser storage. They are not uploaded or synchronized to another device or responder.
+- Voice recognition and text-to-speech depend on browser and device support. Speech recognition may need internet access; manual text entry remains available.
+- GPS requires permission and a supported secure context. A village, landmark, or address can be entered instead.
+- Bluetooth, Wi-Fi Direct, SMS delivery, a rescue gateway, and a connected responder service are **not implemented**. Demo actions do not mean a message reached another phone or a rescue centre.
+- The dashboard map is schematic, not a navigation map.
+- JeevanSignal supports emergency response; it does not replace official services. In India, call **112** when phone service is available.
+
+## Android development track
+
+The separate native Android prototype is in [`android-app/`](android-app/README.md). It supports reviewed reports and encrypted local storage using Android Keystore and SQLite. Nearby-device relay, speech recognition, GPS, and responder delivery are not implemented in that build.
+
+## Technology
+
+- **Web:** HTML, CSS, and JavaScript; browser storage; service worker; Nginx in Docker.
+- **Visual effects:** CSS 3D transforms and gradients, with reduced-motion support.
+- **Android:** Java, SQLite, and Android Keystore.
+- **Hosting:** [Vercel](https://jeevansignal.vercel.app/).
 
 ## Team
 
-IYKYK · Gorji Moukhika · Guruja Vignesh
+**IYKYK** · Gorji Moukhika · Guruja Vignesh
 
