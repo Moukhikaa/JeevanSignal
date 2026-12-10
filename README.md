@@ -2,7 +2,7 @@
 
 **Emergency reporting for communities when ordinary networks are unreliable.**
 
-[Open the live prototype](https://jeevansignal.vercel.app/) · Team IYKYK
+[Open the live prototype](https://jeevansignal.vercel.app/) 
 
 JeevanSignal is a mobile-first emergency reporting prototype for people affected by floods, cyclones, landslides, and other disasters. It helps a person describe an emergency, review the details, and save a report locally. The interface supports English, Hindi, and Telugu.
 
