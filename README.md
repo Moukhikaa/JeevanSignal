@@ -2,7 +2,7 @@
 
 JeevanSignal is a mobile-first emergency reporting prototype for communities affected by floods, cyclones, landslides, and other disasters. The interface supports English, Hindi and Telugu, keeps reports in browser storage, and labels nearby-device relay and responder acknowledgements as simulations.
 
-The home screen features an interactive 3D signal globe made with CSS 3D transforms. It works without downloading a graphics library or needing a network connection. People can start a real report or open a clearly marked fictional sample journey to explore report review and local saving.
+The interface uses an interactive CSS 3D signal globe, a pointer-responsive 3D atmosphere behind every screen, and tactile depth on cards and controls. These effects work without downloading a graphics library or needing a network connection. People can start a real report or open a clearly marked fictional sample journey to explore report review and local saving.
 
 ## Native Android development
 
@@ -39,3 +39,4 @@ The app has no API keys, environment file, backend, or runtime service dependenc
 ## Team
 
 IYKYK · Gorji Moukhika · Guruja Vignesh
+

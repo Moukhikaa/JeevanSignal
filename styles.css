@@ -260,4 +260,38 @@ button:active { transform:scale(.985); }
   .section-heading { margin-top:23px; }.section-heading h2 { font-size:15px; }.recent-strip { grid-template-columns:1fr; }.recent-card { padding:12px; }.prototype-note { font-size:8px; }.page-intro { margin-bottom:15px; }.page-intro h1 { font-size:24px; }.voice-panel,.details-panel,.map-panel,.discovery-panel,.relay-panel,.relay-history-panel { padding:15px 13px; }.metric-card { border-radius:12px; }.report-card { padding:11px; }.report-sample-flag { font-size:6px; }.sample-report-banner { padding:11px; }
   .app-footer { flex-direction:column; gap:5px; padding:11px 14px 14px; font-size:7px; }
 }
-@media (prefers-reduced-motion:reduce) { .signal-globe,.signal-orbit,.globe-center,.globe-pin,.hero-kicker-dot,.orbit-card,.globe-land { animation:none!important; } }
+/* A quiet, pointer-reactive 3D atmosphere behind every screen. */
+.app-shell { position:relative; isolation:isolate; }
+.ambient-scene { position:fixed; z-index:-1; inset:0; overflow:hidden; pointer-events:none; perspective:1400px; transform-style:preserve-3d; background:radial-gradient(ellipse at 88% 8%,rgba(160,218,216,.16),transparent 30%),radial-gradient(ellipse at 10% 72%,rgba(196,223,232,.2),transparent 34%); }
+.ambient-grid-plane { position:absolute; right:-25%; bottom:-36%; left:-25%; height:76%; border-top:1px solid rgba(85,143,151,.07); background-image:linear-gradient(rgba(78,132,143,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(78,132,143,.07) 1px,transparent 1px); background-size:56px 56px; mask-image:linear-gradient(to top,rgba(0,0,0,.6),transparent 78%); transform:rotateX(69deg) translateZ(-170px); transform-origin:center bottom; }
+.ambient-globe { position:absolute; aspect-ratio:1; border:1px solid rgba(78,157,157,.14); border-radius:50%; background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.92),rgba(208,239,232,.45) 11%,rgba(141,206,197,.16) 32%,rgba(125,180,202,.08) 58%,transparent 72%); box-shadow:inset -18px -22px 45px rgba(103,151,166,.06),0 24px 85px rgba(69,133,145,.07); transform-style:preserve-3d; transition:translate .5s cubic-bezier(.2,.7,.2,1); }
+.ambient-globe::before,.ambient-globe::after { position:absolute; inset:-5%; border:1px solid rgba(58,142,146,.11); border-radius:50%; content:""; }
+.ambient-globe::before { transform:rotateY(67deg) scaleX(.5); }
+.ambient-globe::after { transform:rotateX(71deg) rotateZ(-28deg) scaleY(.66); border-color:rgba(58,142,146,.08); }
+.ambient-globe i { position:absolute; top:48%; left:51%; width:8px; height:8px; border:1px solid rgba(255,255,255,.95); border-radius:50%; background:#45b89b; box-shadow:0 0 0 8px rgba(60,184,153,.09),0 0 26px rgba(54,177,150,.48); }
+.ambient-globe-one { top:-215px; right:4%; width:min(540px,43vw); translate:var(--scene-x,0px) var(--scene-y,0px); }
+.ambient-globe-two { top:56%; left:13%; width:min(310px,28vw); opacity:.46; translate:var(--scene-x-reverse,0px) var(--scene-y-reverse,0px); }
+.ambient-orbit { position:absolute; border:1px solid rgba(48,132,143,.1); border-radius:50%; transform-style:preserve-3d; transition:translate .55s cubic-bezier(.2,.7,.2,1); }
+.ambient-orbit-one { top:18%; right:3%; width:min(690px,54vw); height:210px; transform:rotateX(73deg) rotateZ(-18deg); translate:var(--scene-x-reverse,0px) var(--scene-y,0px); }
+.ambient-orbit-two { right:10%; bottom:6%; width:min(430px,36vw); height:130px; border-style:dashed; opacity:.5; transform:rotateX(71deg) rotateZ(35deg); translate:var(--scene-x,0px) var(--scene-y-reverse,0px); }
+
+/* Give panels a glass edge and a small, tactile 3D lift on hover. */
+.sidebar { backdrop-filter:blur(20px); }
+.topbar { box-shadow:0 8px 28px rgba(28,62,72,.035); }
+.panel,.quick-card,.map-panel,.priority-panel,.discovery-panel,.relay-panel,.relay-history-panel,.safety-card,.help-card,.metric-card,.report-card,.trust-card,.journey-card,.recent-card { position:relative; transform-style:preserve-3d; transition:transform .24s cubic-bezier(.2,.7,.2,1),box-shadow .24s ease,border-color .24s ease; }
+.panel,.quick-card,.map-panel,.priority-panel,.discovery-panel,.relay-panel,.relay-history-panel,.safety-card,.help-card,.metric-card,.report-card,.trust-card,.recent-card { background-image:linear-gradient(145deg,rgba(255,255,255,.94),rgba(248,252,252,.82)); box-shadow:0 12px 32px rgba(22,61,72,.055),inset 0 1px rgba(255,255,255,.92); }
+.panel:hover,.quick-card:hover,.map-panel:hover,.priority-panel:hover,.discovery-panel:hover,.relay-panel:hover,.relay-history-panel:hover,.safety-card:hover,.help-card:hover,.metric-card:hover,.report-card:hover,.trust-card:hover,.journey-card:hover,.recent-card:hover { z-index:2; transform:perspective(1100px) rotateX(1.1deg) rotateY(-.65deg) translateY(-3px) translateZ(5px); border-color:#cfe4e2; box-shadow:0 22px 42px rgba(22,73,78,.105),inset 0 1px rgba(255,255,255,.95); }
+.signal-globe { will-change:transform; }
+.hero-sos,.sample-button,.primary-button,.secondary-button,.relay-action,.ack-button { transform-style:preserve-3d; }
+.hero-sos:hover,.sample-button:hover,.primary-button:hover,.secondary-button:hover,.relay-action:hover,.ack-button:hover { transform:perspective(800px) translateY(-2px) translateZ(5px); }
+@keyframes ambient-drift { 0%,100% { translate:0 0; } 50% { translate:0 -12px; } }
+@media (max-width:680px) {
+  .ambient-globe-one { top:-90px; right:-195px; width:370px; opacity:.55; }
+  .ambient-globe-two { top:61%; left:-190px; width:290px; opacity:.32; }
+  .ambient-orbit-one { top:13%; right:-43%; width:410px; height:145px; }
+  .ambient-orbit-two { right:-34%; bottom:9%; width:320px; height:105px; }
+  .ambient-grid-plane { right:-80%; left:-80%; bottom:-27%; height:58%; background-size:42px 42px; }
+  .panel:hover,.quick-card:hover,.map-panel:hover,.priority-panel:hover,.discovery-panel:hover,.relay-panel:hover,.relay-history-panel:hover,.safety-card:hover,.help-card:hover,.metric-card:hover,.report-card:hover,.trust-card:hover,.journey-card:hover,.recent-card:hover { transform:translateY(-2px); }
+}
+@media (prefers-reduced-motion:reduce) { .signal-globe,.signal-orbit,.globe-center,.globe-pin,.hero-kicker-dot,.orbit-card,.globe-land,.ambient-globe,.ambient-orbit { animation:none!important; transition:none!important; } }
+

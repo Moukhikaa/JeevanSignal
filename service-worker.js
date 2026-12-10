@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_NAME = "jeevansignal-shell-v2";
+const CACHE_NAME = "jeevansignal-shell-v3";
 const APP_FILES = ["./", "./index.html", "./styles.css", "./app.js"];
 
 self.addEventListener("install", (event) => {
@@ -38,3 +38,4 @@ self.addEventListener("fetch", (event) => {
     })
   );
 });
+
