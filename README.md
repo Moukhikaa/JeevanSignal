@@ -57,7 +57,4 @@ The separate native Android prototype is in [`android-app/`](android-app/README.
 - **Android:** Java, SQLite, and Android Keystore.
 - **Hosting:** [Vercel](https://jeevansignal.vercel.app/).
 
-## Team
-
-**IYKYK** · Gorji Moukhika · Guruja Vignesh
 
